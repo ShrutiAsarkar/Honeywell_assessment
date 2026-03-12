@@ -1,0 +1,74 @@
+[
+  {
+    "query": "What were the main causes for increased lead times mentioned in the report?",
+    "answer": "I don\u2019t know from the document.",
+    "retrieved_chunks": [
+      {
+        "page": 2,
+        "score": 1.110899567604065
+      },
+      {
+        "page": 3,
+        "score": 1.3406504392623901
+      },
+      {
+        "page": 5,
+        "score": 1.3712984323501587
+      }
+    ]
+  },
+  {
+    "query": "List the KPIs for Region B from the Q3 table.",
+    "answer": "On-time Delivery (%) - 88.1\nExpedited Shipments (%) - 12.5\nInventory Turns - 2.8\nAvg Lead Time (days) - 21",
+    "retrieved_chunks": [
+      {
+        "page": 3,
+        "score": 0.7612432837486267
+      },
+      {
+        "page": 2,
+        "score": 1.4850176572799683
+      },
+      {
+        "page": 4,
+        "score": 1.5012381076812744
+      }
+    ]
+  },
+  {
+    "query": "Which parts have lead time more than 30 days?",
+    "answer": "P-1002 Navigation Sensor Sensor 10 45 \nP-1003 Hydraulic Actuator Actuator 5 60 \nP-1005 Comms Antenna Antenna 18 25",
+    "retrieved_chunks": [
+      {
+        "page": 5,
+        "score": 1.044202208518982
+      },
+      {
+        "page": 4,
+        "score": 1.1544395685195923
+      },
+      {
+        "page": 2,
+        "score": 1.1677125692367554
+      }
+    ]
+  },
+  {
+    "query": "What is the procedure for critical parts exceptions and the SLA for documenting root cause?",
+    "answer": "Critical parts (defined as those with mean time to failure < 1000 hours) follow an expedited PO path with parallel approvals. All exceptions require a documented root cause within 48 hours.",
+    "retrieved_chunks": [
+      {
+        "page": 5,
+        "score": 1.1613969802856445
+      },
+      {
+        "page": 1,
+        "score": 1.5435495376586914
+      },
+      {
+        "page": 6,
+        "score": 1.544224739074707
+      }
+    ]
+  }
+]
